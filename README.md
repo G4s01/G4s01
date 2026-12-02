@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm G4s01 👋
 
-<!--
-**G4s01/G4s01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Public projects
 
-Here are some ideas to get you started:
+### KuroTV
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+An open-source anime streaming project with mobile and sync-server components.
+
+- [KuroTV Mobile](https://github.com/G4s01/KuroTV_M) — Android phone and tablet client.
+- [KuroTV Sync Server](https://github.com/G4s01/KuroTV_S) — self-hosted sync server and web console.
+
+### Homelab
+
+- [TheView](https://github.com/G4s01/TheView) — customizable homelab dashboard managed through a web interface.
+
+### Media tools
+
+- [ReCut](https://github.com/G4s01/ReCut) — web app for quickly clipping videos without re-encoding.
+
+<!-- Future project images: images/kurotv-mobile.png, images/kurotv-sync-server.png, images/theview.png, images/recut.png -->
